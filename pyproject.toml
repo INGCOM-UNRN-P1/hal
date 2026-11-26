@@ -40,11 +40,11 @@ dependencies = [
 # Herramientas del ecosistema que se usan como biblioteca (N-ECO-01). Referencias git fijadas
 # a commits publicados; sin el extra se usa el camino propio (gcc, sin sandbox de nostromo…).
 ecosistema = [
-    "vasquez @ git+https://github.com/INGCOM-UNRN-P1/vasquez@709dd0594d7094a17ed003eda66cc1feb640c599",
-    "daedalus @ git+https://github.com/INGCOM-UNRN-P1/daedalus@0d3da518270cea8d6a0dff85d8cec61de2e89fff",
-    "nostromo @ git+https://github.com/INGCOM-UNRN-P1/nostromo@cc3f792a65de0cab4c7d846b92b0df6182994d49",
+    "vasquez @ git+https://github.com/INGCOM-UNRN-P1/vasquez@92b889679acf2f82dd6576d026f2267fc723997d",
+    "daedalus @ git+https://github.com/INGCOM-UNRN-P1/daedalus@c2c589bce318b0d6d5d6b324fecc20f3b0f2a8ec",
+    "nostromo @ git+https://github.com/INGCOM-UNRN-P1/nostromo@033edd119afde3f0d17357d39fd70d5d163278c8",
     # Si la función de una recursión infinita tiene caso base (core/pila.py); sin el extra, su CLI.
-    "sebastian @ git+https://github.com/INGCOM-UNRN-P1/sebastian@3b3a12d79772fd587d6cb3deca214d2354ca57b2",
+    "sebastian @ git+https://github.com/INGCOM-UNRN-P1/sebastian@5167f827f0be4a446492b82489549f1b98ecc7bd",
 ]
 
 [project.urls]
